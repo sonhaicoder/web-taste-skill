@@ -1,14 +1,14 @@
 ---
 name: web-taste
 description: |
-  Anti-slop frontend skill. Build web UI (landing/prototype/dashboard/marketing/editorial) ĐẠT Kimi/Lovable-tier với 3 luật cứng:
-  (1) Turn 1 emit Discovery Form lock brief TRƯỚC khi gen pixel,
+  Anti-slop web frontend skill — AUTO-TRIGGER mọi web UI task. Force ship Kimi/Lovable-tier quality bằng 3 luật cứng:
+  (1) Turn 1 emit Discovery Form lock brief TRƯỚC khi gen pixel (cho task lớn) hoặc apply quality bar (cho tweak nhỏ),
   (2) Turn 2 pick 1 trong 5 visual directions deterministic (OKLch palette + font + posture) hoặc extract brand-spec — KHÔNG freestyle,
-  (3) Turn 3+ TodoWrite plan → live updates → 27 anti-pattern checklist + 5-dim critique + quality tier check → ship single artifact.
-  Bao gồm: 8 references (directions/discovery-form/anti-slop/critique/design-md-format/quality-tiers/hero-patterns/section-blueprints/motion-recipes), 8 starter design systems (Kimi, Lovable, Linear, Stripe, Apple, Monocle, Brutalist, Datadog).
-  Distilled từ open-design, taste-skill, impeccable.style, getdesign.md, kimi.com, lovable.dev, huashu-design, guizang-ppt.
-  Trigger keywords: "build landing", "tạo page mới", "design web", "render UI", "prototype", "build từ scratch", "design như Kimi/Lovable/Linear/Stripe/Apple/Monocle".
-  KHÔNG dùng cho mobile (Flutter/iOS/Android/RN), backend, hoặc tweaks component nhỏ.
+  (3) Turn 3+ TodoWrite plan → live updates → 27 anti-pattern checklist + 5-dim critique + quality tier scoring → ship single artifact.
+  AUTO-TRIGGER khi: chạm file .tsx/.jsx/.ts/.vue/.svelte/.astro/.html/.css/.scss/.tailwind, hoặc user nói "build/sửa/render/design/tạo/refactor" + "page/landing/UI/component/storefront/admin/site/web/trang/giao diện/style/theme", hoặc "design như Kimi/Lovable/Linear/Stripe/Apple/Monocle/Vercel/Notion".
+  Bao gồm: 9 references (directions/discovery-form/anti-slop/critique/design-md-format/quality-tiers/hero-patterns/section-blueprints/motion-recipes), 8 starter design systems (Kimi, Lovable, Linear, Stripe, Apple, Monocle, Brutalist, Datadog).
+  Distilled từ open-design (24K stars), taste-skill, impeccable.style, getdesign.md, kimi.com, lovable.dev, huashu-design, guizang-ppt.
+  KHÔNG dùng cho: mobile (Flutter/iOS/Android/RN — dùng mobile-design), backend (API/DB), config/infra (CI/env/docker).
 ---
 
 # Web-Taste — Anti-Slop Frontend Skill (Kimi/Lovable-tier)
@@ -19,20 +19,36 @@ description: |
 
 ---
 
-## 1. KHI NÀO ACTIVATE
+## 1. KHI NÀO ACTIVATE — AUTO-TRIGGER MỌI WEB TASK
 
 ```
-DÙNG khi:
-  ✓ User nói "build landing/marketing page", "tạo trang mới", "render UI", "design web", "prototype"
-  ✓ User nói "design như Linear/Stripe/Apple/Monocle/Notion"
-  ✓ User attach Figma/screenshot, ask "build cái này thành web"
-  ✓ Project mới hoàn toàn, chưa có DESIGN.md / theme
+AUTO-TRIGGER khi (BẤT KỲ điều kiện nào):
+  ✓ Chạm file: .tsx, .jsx, .ts, .vue, .svelte, .astro, .html, .css, .scss
+  ✓ Chạm thư mục: components/, pages/, app/, src/, public/
+  ✓ User nói "build / sửa / render / design / tạo / refactor / fix / thêm" +
+            "page / landing / UI / component / storefront / admin / site /
+             web / trang / giao diện / style / theme / form / modal / card"
+  ✓ User mention brand: "design như Kimi/Lovable/Linear/Stripe/Apple/
+                         Monocle/Vercel/Notion/Cursor/v0/Anthropic"
+  ✓ User attach Figma URL / screenshot / mockup
+  ✓ Project có package.json với react/vue/svelte/next/astro
+
+DEPTH OF APPLICATION (skill scale theo task size):
+  ┌─ Big task (build từ scratch / new page / major refactor)
+  │    → FULL workflow: Discovery Form → Direction → TodoWrite → 9 steps → tier scoring
+  │
+  ├─ Medium task (refactor section / theme rebuild / new feature UI)
+  │    → SKIP Discovery Form, apply: directions + anti-slop + 5-dim critique
+  │
+  └─ Small task (tweak / bug fix UI / 1 component edit)
+       → APPLY: anti-slop checklist + tactile press + responsive check
+       → KHÔNG mở Discovery Form (waste user time)
 
 KHÔNG dùng khi:
-  ✗ Sửa component nhỏ trong app có sẵn → dùng skill khác (frontend-design)
-  ✗ Mobile app (Flutter/RN/iOS/Android) → mobile-design
-  ✗ Backend / API / DB → skill backend
-  ✗ Bug fix nhanh, không phải UI build → fix trực tiếp
+  ✗ Mobile app (Flutter/RN/iOS/Android/SwiftUI/Compose) → mobile-design
+  ✗ Backend (API/DB/service/migration) → backend skills
+  ✗ Config/infra (CI/CD/env/docker/deploy) → no UI involved
+  ✗ Pure logic/algorithm (no UI surface) → general coding skill
 ```
 
 ---

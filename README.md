@@ -1,9 +1,20 @@
 # Web-Taste Skill
 
-> Anti-slop frontend skill cho AI coding agents (Claude Code / Cursor / Codex / Gemini CLI).
-> Distilled từ 6 nguồn: open-design, taste-skill, impeccable.style, getdesign.md, designmd.ai, refero.design, huashu-design, guizang-ppt.
+> **Anti-slop web frontend skill cho AI coding agents** (Claude Code / Cursor / Codex / Gemini CLI / Kimi CLI / Hermes / OpenCode).
+> Auto-trigger MỌI web task. Force ship **Kimi/Lovable-tier** quality bằng deterministic guardrails + ready-to-paste blueprints.
+> Distilled từ 8 nguồn: [open-design](https://github.com/nexu-io/open-design), [taste-skill](https://github.com/Leonxlnx/taste-skill), [impeccable.style](https://impeccable.style/), [getdesign.md](https://getdesign.md/), [designmd.ai](https://designmd.ai/), [refero.design](https://styles.refero.design/), [kimi.com](https://kimi.com/), [lovable.dev](https://lovable.dev/).
 
-**Triết lý cốt lõi:** AI không freestyle. Lock brief bằng Discovery Form → pick deterministic Direction → execute với 27 anti-pattern guardrails + 5-dim self-critique → ship 1 artifact.
+**Triết lý:** AI không freestyle. Lock brief bằng Discovery Form → pick deterministic Direction → execute với 27 anti-pattern guardrails + 5-dim critique + 26-aspect tier scoring → ship 1 artifact.
+
+## Auto-trigger
+
+Skill kích hoạt **TỰ ĐỘNG** khi:
+- Chạm file: `.tsx`, `.jsx`, `.ts`, `.vue`, `.svelte`, `.astro`, `.html`, `.css`, `.scss`
+- Chạm thư mục: `components/`, `pages/`, `app/`, `src/`
+- User nói: build/sửa/render/design/tạo + page/landing/UI/component/storefront/admin/site
+- User mention: "design như Kimi/Lovable/Linear/Stripe/Apple/Monocle/Vercel"
+
+**Scale theo task size:** big task → full Discovery Form workflow · medium → skip form apply directions · small → quick anti-slop checklist.
 
 ---
 
