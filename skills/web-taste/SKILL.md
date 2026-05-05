@@ -1,19 +1,21 @@
 ---
 name: web-taste
 description: |
-  Anti-slop frontend skill. Build web UI (landing/prototype/dashboard/marketing/editorial) với 3 luật cứng:
+  Anti-slop frontend skill. Build web UI (landing/prototype/dashboard/marketing/editorial) ĐẠT Kimi/Lovable-tier với 3 luật cứng:
   (1) Turn 1 emit Discovery Form lock brief TRƯỚC khi gen pixel,
   (2) Turn 2 pick 1 trong 5 visual directions deterministic (OKLch palette + font + posture) hoặc extract brand-spec — KHÔNG freestyle,
-  (3) Turn 3+ TodoWrite plan → live updates → 27 anti-pattern checklist + 5-dim critique → ship single artifact.
-  Distilled từ open-design, taste-skill, impeccable.style, getdesign.md, huashu-design, guizang-ppt.
-  Trigger keywords: "build landing", "tạo page mới", "design web", "render UI", "prototype", "build từ scratch", "make a marketing site".
+  (3) Turn 3+ TodoWrite plan → live updates → 27 anti-pattern checklist + 5-dim critique + quality tier check → ship single artifact.
+  Bao gồm: 8 references (directions/discovery-form/anti-slop/critique/design-md-format/quality-tiers/hero-patterns/section-blueprints/motion-recipes), 8 starter design systems (Kimi, Lovable, Linear, Stripe, Apple, Monocle, Brutalist, Datadog).
+  Distilled từ open-design, taste-skill, impeccable.style, getdesign.md, kimi.com, lovable.dev, huashu-design, guizang-ppt.
+  Trigger keywords: "build landing", "tạo page mới", "design web", "render UI", "prototype", "build từ scratch", "design như Kimi/Lovable/Linear/Stripe/Apple/Monocle".
   KHÔNG dùng cho mobile (Flutter/iOS/Android/RN), backend, hoặc tweaks component nhỏ.
 ---
 
-# Web-Taste — Anti-Slop Frontend Skill
+# Web-Taste — Anti-Slop Frontend Skill (Kimi/Lovable-tier)
 
-> **Triết lý cốt lõi:** AI không freestyle. Lock brief → pick deterministic direction → execute với guardrails → ship 1 artifact.
-> Source: distilled từ open-design (24K stars), taste-skill, impeccable.style, getdesign.md, huashu-design.
+> **Mục tiêu:** ship UI **đạt Kimi-tier hoặc Lovable-tier** — senior designer level, không phải "đẹp tạm được".
+> **Triết lý:** AI không freestyle. Lock brief → pick deterministic direction → execute với guardrails + ready-to-paste blueprints → ship 1 artifact.
+> Source: distilled từ open-design (24K stars), taste-skill, impeccable.style, getdesign.md, kimi.com, lovable.dev.
 
 ---
 
@@ -294,7 +296,7 @@ User có thể override bằng prompt: "make it more variance", "less motion", "
 
 ---
 
-## 8. WORKFLOW EXECUTION (recap)
+## 8. WORKFLOW EXECUTION (recap với Kimi/Lovable-tier target)
 
 ```
 TURN 1
@@ -307,28 +309,61 @@ TURN 2 (branch on `brand` answer)
   ├─ B. "Have brand spec / Match reference" → extract → write DESIGN.md → goto Turn 3
   └─ C. else → tone-based default direction → goto Turn 3
 
-TURN 3+
+TURN 3+ — TARGET KIMI/LOVABLE-TIER, NOT "decent"
+  ├─ READ references/quality-tiers.md → know the bar
   ├─ TodoWrite plan (5-10 imperative items)
   ├─ Mark steps in_progress / completed live (no batch)
+  ├─ HERO: pick from references/hero-patterns.md (7 ready-to-paste)
+  ├─ SECTIONS: pick from references/section-blueprints.md (10 ready-to-paste)
+  ├─ MOTION: add từ references/motion-recipes.md (ambient pulse + entrance reveal mandatory)
   ├─ Wireframe pass first (grey blocks, labelled stubs) — show visible early
-  ├─ Fill real copy + imagery
-  ├─ Step 7: 27-anti-pattern audit (P0 must all pass)
-  ├─ Step 8: 5-dim critique (philosophy/hierarchy/execution/specificity/restraint, fix < 3/5)
+  ├─ Fill real copy + imagery (specific numbers, real names, picsum.photos)
+  ├─ Step 7: 27-anti-pattern audit (P0 must all pass) — references/anti-slop.md
+  ├─ Step 8: 5-dim critique (fix < 3/5) — references/critique.md
+  ├─ Step 9: Quality tier scoring (≥ 24/26 = Kimi/Lovable-tier achieved) — references/quality-tiers.md
   └─ Emit single <artifact>
 ```
 
 ---
 
-## 9. REFERENCE FILES
+## 9. REFERENCE FILES — đọc on-demand
 
+### Foundation (luôn đọc khi bắt đầu task lớn)
 | File | Khi nào đọc |
 |------|-------------|
+| `references/quality-tiers.md` | **BẮT BUỘC** đọc ở Turn 3 — Kimi-tier vs Lovable-tier checklist + scoring rubric |
 | `references/directions.md` | User chọn "Pick direction" → bind palette/font verbatim |
 | `references/discovery-form.md` | Viết Discovery Form — full JSON schema, edge cases, examples |
-| `references/anti-slop.md` | Step 7 audit — full 27 anti-patterns với fix recommendations |
-| `references/critique.md` | Step 8 — 5-dim self-critique framework |
-| `references/design-md-format.md` | Branch B (extract brand-spec) hoặc tạo DESIGN.md mới |
-| `design-systems/*.md` | Real DESIGN.md examples (Linear, Stripe, Apple, Monocle, Brutalist) |
+
+### Building (đọc khi viết section/hero)
+| File | Khi nào đọc |
+|------|-------------|
+| `references/hero-patterns.md` | **READY-TO-PASTE** 7 hero patterns (oversized display, bento, asymmetric split, cinematic, animated pulse, magazine drop cap, dual-tone) |
+| `references/section-blueprints.md` | **READY-TO-PASTE** 10 sections (bento, zig-zag, pricing, testimonial wall, FAQ, stat strip, CTA, footer, logo strip, comparison) + section combo recipes |
+| `references/motion-recipes.md` | 10 animation recipes (ambient pulse, IntersectionObserver reveal, sticky stack, magnetic button, shimmer, tactile press, counter-up, choreography, parallax, cursor spotlight) |
+
+### QA (đọc ở Step 7-8)
+| File | Khi nào đọc |
+|------|-------------|
+| `references/anti-slop.md` | Step 7 — full 27 anti-patterns với fix recommendations |
+| `references/critique.md` | Step 8 — 5-dim self-critique framework với scoring rubric |
+
+### Brand spec
+| File | Khi nào đọc |
+|------|-------------|
+| `references/design-md-format.md` | Branch B (extract brand-spec) hoặc tạo DESIGN.md mới — Google Stitch compatible |
+
+### Starter Design Systems (8 cái)
+| File | Direction | Best for |
+|------|-----------|----------|
+| `design-systems/kimi-style.md` | Editorial Premium AI | AI tool landing, Kimi-tier target |
+| `design-systems/lovable-style.md` | Modern Minimal Cinematic | AI builder, dev tool, Lovable-tier target |
+| `design-systems/linear.md` | Modern Minimal Dark | Dev tool, productivity SaaS |
+| `design-systems/stripe.md` | Warm Soft | Fintech, wellness, indie SaaS |
+| `design-systems/apple.md` | Modern Minimal Premium | Premium product, brand site |
+| `design-systems/monocle-editorial.md` | Editorial | Long-form, content, journalism |
+| `design-systems/brutalist-arena.md` | Brutalist | Agency, manifesto, creative |
+| `design-systems/datadog-utility.md` | Tech Utility | Dashboard, admin, data-heavy |
 
 ---
 
@@ -348,4 +383,36 @@ A: Default React + TailwindCSS (v3 hoặc v4 — check `package.json`). Adapt n�
 
 ---
 
-**Triết lý cuối:** Mỗi rule trên đây là 1 lựa chọn cố ý chống lại default biases của LLM. AI mặc định ship "trung bình đẹp" vì training data đầy mediocre web. Skill này force ship "có taste" bằng deterministic guardrails.
+**Triết lý cuối:** Mỗi rule trên đây là 1 lựa chọn cố ý chống lại default biases của LLM. AI mặc định ship "trung bình đẹp" vì training data đầy mediocre web. Skill này force ship "có taste" bằng deterministic guardrails + ready-to-paste blueprints + quality tier scoring.
+
+---
+
+## 11. QUALITY TIER QUICK REFERENCE
+
+```
+TIER 1 — "AI default"        — Bootstrap/shadcn vibe, instantly recognizable as AI gen
+TIER 2 — "Decent"            — Pass review, không xấu nhưng không memorable
+TIER 3 — "Kimi/Lovable-tier" — Senior designer level (TARGET)
+```
+
+### Kimi-tier signature checklist (editorial premium AI)
+```
+□ Page padding ≥ py-32, ambient gradient pulse, AI input prominent
+□ Display clamp(48px, 7vw, 96px+), italic/serif emphasis, tracking-tighter
+□ One accent ≤ 2 instances, real product UI screenshots
+□ Mono numerics tabular, sticky frosted nav backdrop-blur-xl
+□ NO Inter display, NO emoji icons, NO 3-col equal feature grid
+```
+
+### Lovable-tier signature checklist (modern minimal cinematic)
+```
+□ Bento grid hero (6-9 tiles) HOẶC oversized type ≥ text-7xl
+□ Dark mode native, animated gradient pulse 2+ layers
+□ Big bold display weight 600+, gradient text emphasis ≤ 1 element
+□ Cards rounded-3xl border-white/10, conversational hero copy
+□ Specific stats organic (847k, 14ms, 99.97%), real product preview tiles
+```
+
+**Score self ≥ 24/26 trên 13 aspects** (xem `references/quality-tiers.md` cho full table) → Kimi/Lovable-tier achieved.
+
+**< 20/26 → AI default — major rework needed.**
